@@ -5,6 +5,7 @@ SYS 265
 
 In this lab, we installed git on a few of our different operating systems, and used the git push / pull commands to update our github repository. We also created a linux SSH script to create users, modify their priv's, and allow for pass wordless SSH entry into our docker box.  
 [A Link to the Lab Document can be found here](https://docs.google.com/document/d/176E9qV5ATZUmTuecYhRnYv5pcclOCEr5azYrKEeFr98/edit)
+
 [A Link to my Submission can be found here](https://docs.google.com/document/d/1boxPmbqZboHKVp4p92GUxU0a8_OmN3ppZnN6qhkcVDU/edit)
 
 Some key things to note include:
