@@ -15,7 +15,7 @@ Some key things to note include:
 Default Syntax for what would be in an SSH securing script
 ![image](https://github.com/kalvin-zachhuber/kalvin-zachhuber-SysAdmin265-Spr2024/assets/113249152/2320e27f-326f-41db-8591-486c3b59939d)
 
-We used our generated public key, or id_rsa.pub to allow any user who had access to this key to be allowed SSH privilege's into our docker box. Using our script, we can streamline the process of adding in new accounts and since our script pulls our pub key and places it into the new users known keys, they are given proper sign in privelages. 
+We used our generated public key, or id_rsa.pub to allow any user who had access to this key to be allowed SSH privilege's into our docker box. Using our script, we can streamline the process of adding in new accounts and since our script pulls our pub key and places it into the new users known keys, they are given proper sign in privilege's. 
 
 Screenshots of commands used to create our pub key
 ![image](https://github.com/kalvin-zachhuber/kalvin-zachhuber-SysAdmin265-Spr2024/assets/113249152/ea969876-19f8-43d0-bc7e-845646e5706e)
